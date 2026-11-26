@@ -1,185 +1,109 @@
-# 👋 Hi, I'm Yonatan Semate (anony-bocha)
+# 👋 Hi, I'm Yonatan Semate
 
-<div align="center">
+### Cybersecurity Researcher | Penetration Tester | Security Automation Engineer | MSc Cybersecurity Student
 
-### Cybersecurity Researcher | Penetration Tester | MSc Cybersecurity Student
+I work at the intersection of **cybersecurity research, penetration testing, and software engineering**. My focus is identifying security weaknesses, evaluating attack behavior, and developing practical tools that make security testing more reliable and effective.
 
-**Web & API Security · Vulnerability Assessment · AI Security · Incident Response · Python/Django**
-
-I research security problems, build practical security tools, and explore ways to make automated penetration testing more reliable and trustworthy.
-
-<a href="https://github.com/anony-bocha">
-  <img src="https://img.shields.io/github/followers/anony-bocha?style=social" alt="GitHub followers" />
-</a>
-<a href="https://www.linkedin.com/in/yonatan-semate-3403712bb/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=social&logo=linkedin" alt="LinkedIn" />
-</a>
-
-</div>
+I'm currently pursuing a Master's degree in Cybersecurity and building hands-on projects in web application security, AI-assisted penetration testing, and automated vulnerability assessment.
 
 ---
 
-## 🛡️ About Me
+## 🔐 Core Expertise
 
-I am a cybersecurity researcher and penetration tester with a background in computer science and backend development.
+- **Web Application Security:** Vulnerability assessment, security testing, and access-control analysis.
+- **API Security:** REST API testing, authentication, authorization, and access-control weaknesses.
+- **Penetration Testing:** Reconnaissance, service enumeration, vulnerability identification, and validation.
+- **Security Research:** AI-driven penetration testing, exploit verification, and reproducible experiments.
+- **Security Automation:** Python-based tools for scanning, analysis, and reporting.
+- **Backend Engineering:** Django, Django REST Framework, database design, and API development.
 
-Currently pursuing an **MSc in Cybersecurity at Ethiopian Defence University**, I focus on practical security research, web application and API security, vulnerability assessment, and AI-assisted penetration testing.
+## 🚀 Featured Projects
 
-My interests include:
+### 1. VeriPen — Attacker–Verifier Security Research
+**Independent research project**
 
-- Web Application and API Penetration Testing
-- Vulnerability Assessment and Security Research
-- Broken Access Control and IDOR
-- Network Security and Reconnaissance
-- Incident Response and Cyber Defense
-- LLM and AI Security
-- Python-Based Security Automation
+An experimental framework exploring how AI-driven penetration-testing agents can distinguish proposed exploits from verified execution.
 
-I enjoy combining software engineering with security research to identify weaknesses, validate findings, and develop practical solutions.
+- Agent Red: Generates structured attack plans and exploit claims.
+- Agent Blue: Evaluates responses using deterministic canary-based verification.
+- Independent experiment harness: Evaluates ground-truth outcomes.
 
----
+🔗 [View VeriPen on GitHub](https://github.com/anony-bocha/veripen)
 
-## 🔬 Featured Research & Projects
+### 2. AI Pentester — Automated Vulnerability Assessment
 
-### 1. [VeriPen — AI-Driven Exploit Verification](https://github.com/anony-bocha/veripen)
+A Django-based security assessment project designed to automate parts of vulnerability discovery, analysis, and reporting.
 
-**Current cybersecurity research project**
+- Target and scan management.
+- Security findings and risk scoring.
+- Nmap-based scanning integration.
+- Dashboard and vulnerability reporting.
 
-VeriPen investigates how autonomous penetration-testing agents can distinguish genuine exploit execution from responses that only appear successful.
+🔗 [View AI Pentester on GitHub](https://github.com/anony-bocha/ai-pentester)
 
-The framework explores an Attacker–Verifier architecture:
+### 3. NetGuard — Network Security Project
 
-- **Agent Red:** Generates structured exploit proposals.
-- **Agent Blue:** Independently evaluates responses using deterministic canary-based verification.
-- **Independent Ground Truth:** Evaluates execution through experimental marker evidence.
+A practical project focused on network security and defensive monitoring.
 
-**Research areas:** LLM security, exploit verification, false-positive reduction, adversarial evaluation, and reproducible cybersecurity experiments.
-
-### 2. [AI Pentester](https://github.com/anony-bocha/ai-pentester)
-
-**Python | Django | Security Automation | Machine Learning**
-
-A security research project exploring automated vulnerability assessment and penetration-testing workflows.
-
-Key areas:
-- Target and scan management
-- Network and service discovery
-- Vulnerability assessment
-- Risk scoring and reporting
-- Machine-learning-assisted security analysis
-
-### 3. [NetGuard](https://github.com/anony-bocha/NetGuard)
-
-**Network Security Research**
-
-A project focused on network security monitoring and cybersecurity-related analysis.
+🔗 [View NetGuard on GitHub](https://github.com/anony-bocha/NetGuard)
 
 ---
 
-## 💻 Technology Stack
+## 🛠️ Technical Skills
 
-### Programming & Backend Development
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-</p>
-
-### Databases & Development Tools
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-</p>
-
-### Cybersecurity Tools & Areas
-
-<p>
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/API_Security-00599C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Penetration_Testing-CC0000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Incident_Response-333333?style=for-the-badge" />
-</p>
-
----
+| Category | Technologies |
+|---|---|
+| Programming | Python, JavaScript, PHP |
+| Backend | Django, Django REST Framework |
+| APIs | REST API Development and Security Testing |
+| Databases | PostgreSQL, MySQL, SQLite |
+| Security | Nmap, Vulnerability Assessment, Penetration Testing |
+| Development | Git, Linux, HTML, CSS |
+| Research | Machine Learning in Cybersecurity, AI Security |
 
 ## 🎓 Education & Professional Development
 
-**MSc in Cybersecurity**  
-Ethiopian Defence University | 2025–2027
+- **MSc Cybersecurity** — Ethiopian Defence University (2025–2027)
+- **BSc Computer Science** — Dire Dawa University
+- INSA SOC Analyst Essentials — Tier 1 & Tier 2
+- Additional training in Programming, Data Analysis, AI, and Android Development.
 
-**BSc in Computer Science**  
-Dire Dawa University
+## 🎯 Current Research Interests
 
-**Professional Training**
-- INSA SOC Analyst Essentials — Tier 1
-- INSA SOC Analyst Essentials — Tier 2
-- Udacity / Accenture: Programming, Data Analysis, AI, and Android Development Fundamentals
+- AI-driven penetration testing.
+- Reliable verification of automated exploit claims.
+- Web application and API security.
+- Machine learning for cybersecurity.
+- Security testing automation.
+- Vulnerability discovery and responsible disclosure.
 
----
+## 🤝 Open to Opportunities
 
-## 🚀 Other Development Projects
+I'm interested in collaborating with security teams, researchers, and organizations working on practical cybersecurity problems.
 
-- [Food Ordering System](https://github.com/anony-bocha/foodordering) — Django-based online food ordering application with cart, checkout, and authentication.
-- [Notes App](https://github.com/anony-bocha/notes_app) — Note-taking application with authentication and CRUD functionality.
-- [Hospital Management System](https://github.com/anony-bocha/hospital_management_system) — Django application for managing hospital departments, doctors, and appointments.
+**Available for:**
+- Remote penetration-testing projects.
+- Web application and API security assessments.
+- Vulnerability assessment and security research.
+- Security automation and Python development.
+- Manual QA and security testing.
 
----
+I value professional communication, responsible disclosure, clear project scope, and verifiable results.
 
-## 📊 GitHub Statistics
+## 📬 Contact
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=anony-bocha&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anony-bocha&layout=compact&theme=tokyonight&hide_border=true" alt="Top programming languages" />
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-- Advancing VeriPen research and experimental validation.
-- Developing practical AI-assisted cybersecurity tools.
-- Conducting authorized web and API security assessments.
-- Researching exploit verification and vulnerability discovery.
-- Improving security engineering and incident-response capabilities.
-
----
-
-## 🤝 Collaboration & Opportunities
-
-I am interested in connecting with cybersecurity researchers, penetration testers, security engineering teams, and organizations working on application security and AI security.
-
-**Open to:**
-- Remote Penetration Testing Opportunities
-- Vulnerability Assessment Projects
-- Web and API Security Testing
-- Cybersecurity Research Collaborations
-- Python/Django Development Opportunities
-- Incident Response and Security Engineering Roles
-
----
-
-## 📫 Connect With Me
-
-- **Email:** [semateyonatan@gmail.com](mailto:semateyonatan@gmail.com)
+- **Email:** semateyonatan@gmail.com
 - **LinkedIn:** [Yonatan Semate](https://www.linkedin.com/in/yonatan-semate-3403712bb/)
 - **GitHub:** [@anony-bocha](https://github.com/anony-bocha)
 
-<div align="center">
+---
 
-### Building Secure Systems. Researching Trustworthy AI. Advancing Cybersecurity.
+## 📊 GitHub Activity
 
-*Security is not just about finding vulnerabilities; it is about proving, understanding, and responsibly addressing them.*
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=anony-bocha&show_icons=true&hide_border=true&rank_icon=github)
 
-</div>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anony-bocha&layout=compact&hide_border=true)
+
+---
+
+*Building practical security tools. Researching reliable AI security testing. Learning, testing, and improving continuously.*
